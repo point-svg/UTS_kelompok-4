@@ -1,0 +1,17 @@
+{
+  "name": "koscontrol",
+  "version": "1.0.0",
+  "description": "KosControl — Smart Boarding House Management System (Full-Stack MERN UTS Project)",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n CLIENT,SERVER -c green,blue \"npm run dev --prefix client\" \"npm run dev --prefix server\"",
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "install:all": "npm install && npm install --prefix client && npm install --prefix server",
+    "seed": "npm run seed --prefix server",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
