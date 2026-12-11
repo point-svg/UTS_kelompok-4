@@ -137,22 +137,3 @@ Gunakan akun berikut setelah menjalankan `npm run seed` (hanya untuk demonstrasi
 | **Owner** | `owner@koscontrol.id` | `password123` | Dashboard bisnis, properti, kamar, penghuni, keuangan, akun admin |
 | **Admin** | `admin@koscontrol.id` | `password123` | Dashboard operasional, kamar, penghuni, verifikasi bayar, pengaduan |
 | **Tenant** | `penghuni@koscontrol.id` | `password123` | Beranda penghuni, info kamar saya, upload bukti bayar, pengaduan |
-
-## 14. Dokumentasi API & Database
-
-- Dokumentasi lengkap endpoint REST API: [docs/API_DOCUMENTATION.md](docs/API_DOCUMENTATION.md)
-- Skema database Mongoose (8 model): [docs/DATABASE_SCHEMA.md](docs/DATABASE_SCHEMA.md)
-- Daftar & hasil pengujian: [docs/TESTING_CHECKLIST.md](docs/TESTING_CHECKLIST.md)
-
-## 15. Screenshot yang Perlu Dilampirkan (Untuk Laporan UTS)
-
-1. Halaman Login KosControl (Desktop & Mobile).
-2. Dashboard Owner dengan statistik dinamis & grafik pemasukan-pengeluaran.
-3. Halaman Manajemen Kamar (tampilan Tabel & Kartu + modal Tambah/Edit Kamar).
-4. Halaman Verifikasi Pembayaran Admin & Upload Bukti Transfer Penghuni.
-5. Dashboard Tenant pada viewport Smartphone (`375px`) dengan Bottom Navigation.
-6. MongoDB Atlas Collections menampilkan data tersimpan permanen.
-
-## 16. Penjelasan Materi Pertemuan 1–8 yang Diterapkan
-
-Pemetaan lengkap antara materi **Pertemuan 1 sampai 8** dengan implementasi dan file kode terkait tersedia di [docs/UTS_REQUIREMENTS.md](docs/UTS_REQUIREMENTS.md).
